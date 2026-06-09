@@ -1,0 +1,8 @@
+{
+  "name": "StudyTime",
+  "description": "A smart study companion with an interactive Pomodoro focus timer, comprehensive visual dashboards, persistent session logs, and an AI-powered co-study tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
